@@ -25,6 +25,6 @@ class DurationFormatter
             return sprintf('%d h', $hours);
         }
 
-        return sprintf('%d h %02d', $hours, $remainingMinutes);
+        return sprintf('%d h %.1s', $hours, $remainingMinutes);
     }
 }
